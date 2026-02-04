@@ -1,0 +1,22 @@
+{
+  "name": "@ai-bridge/backend",
+  "version": "1.0.0",
+  "description": "Core AI Bridge - Backend TypeScript",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "server": "node server.mjs",
+    "dev": "npm run build && npm run server"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.6",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@ai-bridge/chatbot",
+  "version": "1.0.0",
+  "description": "Chatbot completo: Backend + Frontend + Server",
+  "type": "module",
+  "scripts": {
+    "build:backend": "cd backend && npm run build",
+    "server": "node backend/server.mjs",
+    "dev": "npm run build:backend && npm run server"
+  },
+  "keywords": [
+    "chatbot",
+    "react",
+    "ai",
+    "supabase",
+    "ai-bridge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.6",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "lucide-react": "^0.263.1"
+  }
+}

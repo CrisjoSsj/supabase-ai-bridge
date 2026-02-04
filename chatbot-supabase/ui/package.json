@@ -1,0 +1,21 @@
+{
+  "name": "@ai-bridge/chatbot-supabase",
+  "version": "1.0.0",
+  "description": "Chatbot UI para Supabase Edge Functions",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "chatbot",
+    "react",
+    "supabase",
+    "edge-functions",
+    "gemini"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "lucide-react": "^0.263.1",
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
